@@ -1,0 +1,37 @@
+{
+  "name": "أرشيف بيت الوعي الكويتي",
+  "short_name": "بيت الوعي",
+  "description": "محرك بحث ذكي لأرشيف واتساب — مدعوم بالذكاء الاصطناعي",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0a0e1a",
+  "theme_color": "#0d1530",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "categories": ["productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "بحث سريع",
+      "short_name": "بحث",
+      "description": "ابحث في الأرشيف مباشرة",
+      "url": "/index.html",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
